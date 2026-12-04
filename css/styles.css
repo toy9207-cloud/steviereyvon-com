@@ -555,3 +555,95 @@ body.menu-open .menu-toggle span:nth-child(3){ top:10px; transform: rotate(-45de
   .btn { width: 100%; justify-content: center; }
   .hero-cta-row { flex-direction: column; }
 }
+
+/* ============ WESTERN BLOODSTOCK SALE HUB (temporary: Dec 2026) ============ */
+.sale-band { border-block: 1px solid var(--gold-line); }
+.sale-head { max-width: 880px; }
+.sale-head .eyebrow { display: inline-flex; align-items: center; gap: .6rem; }
+.sale-incentive {
+  font-family: var(--sans); font-size: .95rem; line-height: 1.7; color: var(--stone);
+  border-left: 3px solid var(--gold-deep); padding: .9rem 0 .9rem 1.2rem;
+  background: rgba(193, 154, 78, .06); max-width: 720px;
+}
+.sale-incentive a { color: var(--gold); text-decoration-color: var(--gold-line); }
+.sale-days { margin-top: clamp(2.5rem, 6vw, 4rem); display: grid; gap: 1rem; }
+.sale-day { border: 1px solid var(--gold-line); background: rgba(255,255,255,.02); }
+.sale-day summary {
+  list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 1.2rem;
+  padding: 1.1rem 1.4rem; flex-wrap: wrap;
+}
+.sale-day summary::-webkit-details-marker { display: none; }
+.sale-day summary::after {
+  content: "+"; margin-left: auto; font-family: var(--display);
+  font-size: 1.5rem; color: var(--gold); line-height: 1;
+}
+.sale-day[open] summary::after { content: "\2013"; }
+.sale-day-date { font-family: var(--display); font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 500; }
+.sale-day-count {
+  font-family: var(--sans); text-transform: uppercase; letter-spacing: .22em;
+  font-size: .68rem; color: var(--gold);
+}
+.sale-day-today {
+  font-family: var(--sans); text-transform: uppercase; letter-spacing: .22em; font-size: .68rem;
+  color: var(--ink); background: var(--gold); padding: .3em .8em;
+}
+.sale-lots {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: .6rem; padding: .2rem 1.4rem 1.4rem;
+}
+.lot {
+  display: flex; flex-direction: column; gap: .15rem; padding: .7rem .9rem;
+  border: 1px solid rgba(193, 154, 78, .18); text-decoration: none; color: inherit;
+  transition: border-color .3s var(--ease), background .3s var(--ease), transform .3s var(--ease);
+}
+.lot:hover { border-color: var(--gold); background: rgba(193, 154, 78, .08); transform: translateY(-2px); }
+.lot-hip {
+  font-family: var(--sans); text-transform: uppercase; letter-spacing: .2em;
+  font-size: .62rem; color: var(--gold);
+}
+.lot-name { font-family: var(--display); font-size: 1.12rem; font-weight: 500; line-height: 1.2; }
+.lot-tag {
+  font-family: var(--sans); text-transform: uppercase; letter-spacing: .18em; font-size: .58rem;
+  color: var(--gold); border: 1px solid var(--gold-line); padding: .25em .6em;
+  align-self: flex-start; margin-top: .35rem;
+}
+.sale-note {
+  font-family: var(--sans); font-size: .82rem; color: var(--stone);
+  padding: 0 1.4rem 1rem; margin: 0;
+}
+.sale-ctas { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: clamp(2rem, 5vw, 3rem); }
+.sale-fine { font-family: var(--sans); font-size: .78rem; color: var(--stone); margin-top: 1.6rem; max-width: 640px; line-height: 1.6; }
+@media (max-width: 640px) {
+  .sale-lots { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); padding-inline: .9rem; }
+  .sale-day summary { padding-inline: .9rem; }
+}
+
+/* sale hub: sold prices + brag stats (added 12/4) */
+.lot-price { font-family: var(--display); font-size: 1.05rem; font-weight: 600; color: var(--gold); margin-top: .2rem; }
+.lot--off { opacity: .45; }
+.lot--off:hover { opacity: .7; }
+.sale-stats { margin-top: clamp(2.5rem, 6vw, 4rem); border: 1px solid var(--gold-line); background: rgba(193, 154, 78, .05); padding: clamp(1.4rem, 4vw, 2.5rem); }
+.sale-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; }
+.sale-stat .n { font-family: var(--display); font-weight: 500; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1; color: var(--gold); letter-spacing: -0.01em; }
+.sale-stat .l { font-family: var(--sans); text-transform: uppercase; letter-spacing: .22em; font-size: .64rem; color: var(--stone); margin-top: .55rem; }
+.sale-top { font-family: var(--sans); font-size: .9rem; line-height: 1.9; color: var(--text-light, #eae3d4); margin: 1.6rem 0 0; }
+.sale-top-label { text-transform: uppercase; letter-spacing: .22em; font-size: .64rem; color: var(--gold); margin-right: .8rem; }
+.sale-top a { color: inherit; text-decoration-color: var(--gold-line); }
+.sale-top a:hover { color: var(--gold); }
+.sale-updated { font-family: var(--sans); font-size: .72rem; color: var(--stone); margin: .9rem 0 0; }
+.sale-day-avg { font-family: var(--sans); text-transform: uppercase; letter-spacing: .18em; font-size: .64rem; color: var(--gold); border: 1px solid var(--gold-line); padding: .3em .7em; }
+
+/* sale hub: age/sex filters */
+.sale-filter { display: flex; align-items: flex-end; gap: 1.2rem; flex-wrap: wrap; margin-top: clamp(2rem, 5vw, 3rem); }
+.sale-filter-field { display: flex; flex-direction: column; gap: .45rem; font-family: var(--sans); text-transform: uppercase; letter-spacing: .22em; font-size: .64rem; color: var(--gold); }
+.sale-filter select {
+  appearance: none; -webkit-appearance: none; cursor: pointer;
+  background: rgba(255,255,255,.03) url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23c19a4e' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 1rem center;
+  border: 1px solid var(--gold-line); color: inherit;
+  font-family: var(--sans); font-size: .85rem; letter-spacing: .04em; text-transform: none;
+  padding: .7rem 2.6rem .7rem 1rem; min-width: 210px;
+}
+.sale-filter select:hover, .sale-filter select:focus { border-color: var(--gold); outline: none; }
+.sale-filter select option { background: var(--ink); color: var(--cream); }
+.sale-filter-count { font-family: var(--sans); font-size: .78rem; color: var(--stone); padding-bottom: .8rem; }
+@media (max-width: 640px) { .sale-filter select { min-width: 150px; } }
