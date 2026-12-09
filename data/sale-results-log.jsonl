@@ -102,3 +102,6 @@
 {"hip": 5160, "name": "ZADDY", "field": "price", "old": null, "new": 27000, "at": "2026-12-08T17:17:34.518137-06:00"}
 {"hip": 5177, "name": "CAVIARR", "field": "price", "old": null, "new": 20000, "at": "2026-12-08T17:17:34.518137-06:00"}
 {"hip": 5194, "name": "VON THE ROAD AGAIN", "field": "price", "old": null, "new": 35000, "at": "2026-12-08T17:17:34.518137-06:00"}
+{"hip": 5030, "name": "THE CHEFS KISS", "field": "status", "old": null, "new": "rna", "at": "2026-12-08T18:17:32.823462-06:00"}
+{"hip": 5076, "name": "TUFF DIGGIN REY", "field": "status", "old": null, "new": "rna", "at": "2026-12-08T18:17:32.823462-06:00"}
+{"hip": 5194, "name": "VON THE ROAD AGAIN", "field": "status", "old": null, "new": "rna", "at": "2026-12-08T18:17:32.823462-06:00"}
