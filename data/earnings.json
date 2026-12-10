@@ -1,20 +1,20 @@
 {
-  "total": 32755583,
-  "asOf": "2026-12-03",
+  "total": 32773236,
+  "asOf": "2026-12-10",
   "source": "AQHA QStallions \u2014 Stevie Rey Von Sire Report",
   "sourceUrl": "https://qstallions.com/Report?id=549&which=5",
   "note": "Includes NCHA weekend money. Figures refresh weekly from AQHA QStallions.",
-  "moneyEarners": 948,
-  "foals": 2463,
-  "worldChampions": 3,
+  "moneyEarners": 950,
+  "foals": 2468,
+  "worldChampions": 4,
   "reserveWorldChampions": 1,
   "aqhaPoints": 2534,
   "romAwards": 44,
   "disciplines": {
     "Cutting": 25779104,
-    "Reined Cow Horse": 4916928,
-    "Roping": 1798646,
-    "Ranch": 214322
+    "Reined Cow Horse": 4922864,
+    "Roping": 1809426,
+    "Ranch": 215260
   },
   "history": [
     {
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-03",
       "total": 32755583
+    },
+    {
+      "date": "2026-12-10",
+      "total": 32773236
     }
   ]
 }
