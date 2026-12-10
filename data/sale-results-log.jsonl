@@ -123,3 +123,5 @@
 {"hip": 6192, "name": "TEXAS ACE", "field": "price", "old": null, "new": 33000, "at": "2026-12-09T15:22:12.356034-06:00"}
 {"hip": 6195, "name": "CIRCUS RIDE", "field": "price", "old": null, "new": 100000, "at": "2026-12-09T15:27:11.624047-06:00"}
 {"hip": 6201, "name": "TWO HOT FOUR U", "field": "price", "old": null, "new": 80000, "at": "2026-12-09T15:39:11.972343-06:00"}
+{"hip": 6029, "name": "SUMTHIN LIKE THAT", "field": "price", "old": 40000, "new": 30000, "at": "2026-12-09T21:10:32.379162-06:00"}
+{"hip": 6054, "name": "STEVIE VON BLEU", "field": "status", "old": null, "new": "rna", "at": "2026-12-09T21:10:32.379162-06:00"}
