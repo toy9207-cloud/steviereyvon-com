@@ -150,3 +150,5 @@
 {"hip": 8099, "name": "DIXEE", "field": "price", "old": null, "new": 26000, "at": "2026-12-11T17:24:59.798286-06:00"}
 {"hip": 8101, "name": "TWO POINT 0", "field": "price", "old": null, "new": 90000, "at": "2026-12-11T17:24:59.798286-06:00"}
 {"hip": 8125, "name": "STEVIES PEARL", "field": "price", "old": null, "new": 35000, "at": "2026-12-11T17:24:59.798286-06:00"}
+{"hip": 8006, "name": "RUDOLPH", "field": "price", "old": 28000, "new": 32000, "at": "2026-12-11T19:23:22.259143-06:00"}
+{"hip": 8101, "name": "TWO POINT 0", "field": "status", "old": null, "new": "rna", "at": "2026-12-11T19:23:22.259143-06:00"}
