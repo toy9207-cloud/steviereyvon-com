@@ -164,3 +164,5 @@
 {"hip": 9119, "name": "CHATTING", "field": "price", "old": null, "new": 62000, "at": "2026-12-12T13:15:19.130061-06:00"}
 {"hip": 9122, "name": "SORRELISH", "field": "price", "old": null, "new": 175000, "at": "2026-12-12T13:20:18.173549-06:00"}
 {"hip": 9130, "name": "GLITTYROTTI", "field": "price", "old": null, "new": 120000, "at": "2026-12-12T13:36:22.845502-06:00"}
+{"hip": 9024, "name": "CATCHIN CHAIN", "field": "status", "old": null, "new": "rna", "at": "2026-12-12T16:57:31.699646-06:00"}
+{"hip": 9111, "name": "LE COREYGEOUS", "field": "status", "old": null, "new": "out", "at": "2026-12-12T16:57:35.528976-06:00"}
