@@ -659,3 +659,8 @@ body.menu-open .menu-toggle span:nth-child(3){ top:10px; transform: rotate(-45de
 .newsroom-list .nr-date { display: block; font-family: var(--sans); text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.68rem; color: var(--stone); margin-bottom: 0.3rem; }
 .newsroom-list .nr-head { font-family: var(--display); font-weight: 500; font-size: 1.45rem; line-height: 1.25; color: var(--text-dark); transition: color 0.25s var(--ease); }
 .newsroom-list a:hover .nr-head { color: var(--gold-deep); }
+
+/* ---------- newsroom photos ---------- */
+.news-photo { margin: 0 0 2rem; }
+.news-photo img { width: 100%; height: auto; border: 1px solid var(--gold-line); }
+.news-photo figcaption { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; color: var(--stone-d); margin-top: 0.6rem; text-transform: uppercase; }
