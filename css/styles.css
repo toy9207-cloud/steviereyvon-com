@@ -647,3 +647,15 @@ body.menu-open .menu-toggle span:nth-child(3){ top:10px; transform: rotate(-45de
 .sale-filter select option { background: var(--ink); color: var(--cream); }
 .sale-filter-count { font-family: var(--sans); font-size: .78rem; color: var(--stone); padding-bottom: .8rem; }
 @media (max-width: 640px) { .sale-filter select { min-width: 150px; } }
+
+/* ---------- newsroom (homepage latest + hub link) ---------- */
+.newsroom { max-width: 760px; margin: 3rem auto 0; }
+.newsroom-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.4rem; }
+.newsroom-all { font-family: var(--sans); text-transform: uppercase; letter-spacing: 0.26em; font-size: 0.7rem; color: var(--gold-deep); }
+.newsroom-all:hover { color: var(--gold); }
+.newsroom-list { list-style: none; margin: 0; padding: 0; }
+.newsroom-list li { border-bottom: 1px solid var(--gold-line); }
+.newsroom-list a { display: block; padding: 1.15rem 0; }
+.newsroom-list .nr-date { display: block; font-family: var(--sans); text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.68rem; color: var(--stone); margin-bottom: 0.3rem; }
+.newsroom-list .nr-head { font-family: var(--display); font-weight: 500; font-size: 1.45rem; line-height: 1.25; color: var(--text-dark); transition: color 0.25s var(--ease); }
+.newsroom-list a:hover .nr-head { color: var(--gold-deep); }
