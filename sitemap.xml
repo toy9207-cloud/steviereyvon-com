@@ -14,9 +14,14 @@
 <!-- NEWS:URLS -->
   <url>
     <loc>https://steviereyvon.com/news/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://steviereyvon.com/news/2026-world-champions-stevie-rey-von-breeding.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://steviereyvon.com/news/2026-ncha-futurity-harleyy-quinnn.html</loc>
